@@ -1,1 +1,1 @@
-Welcome to the music-composition wiki!
+[[images/Object Relationships.jpg]]
